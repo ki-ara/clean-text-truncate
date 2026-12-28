@@ -1,0 +1,11 @@
+[project]
+name = "clean-text-truncate"
+version = "0.1.0"
+description = "Sentence- and word-boundary-safe text truncation without mid-word cuts or dangling stopwords (EN/DE)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Jurassic Science Ltd", email = "info@ki-ara.com" }]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
